@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunal Prajapati - Artist Manager | Content Strategist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">Kunal Prajapati</div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#instagram" class="nav-link">Instagram</a>
+                <a href="#collaborations" class="nav-link">Collaborations</a>
+                <a href="#brands" class="nav-link">Brands</a>
+                <a href="#podcasts" class="nav-link">Podcasts</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <!-- IMAGE PLACEHOLDER: Kunal's professional profile photo should go here -->
+                <!-- Recommended size: 300x300px, circular crop, high quality portrait -->
+                <div class="hero-image-placeholder">
+                    <!-- <i class="fas fa-user-circle"></i> -->
+                </div>
+            </div>
+            <div class="hero-right">
+                <h1 class="hero-name">Kunal Prajapati</h1>
+                <div class="hero-tagline">
+                    <span id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">Currently managing and curating content for Khushaal Pawaar, driving millions of views and got him the Best Comedy Influencer Award. A content strategist specializing in fun, relatable, and impactful digital content.</p>
+                <button class="cta-button" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">
+                    Explore My Work
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-left">
+                <h2>Career Summary</h2>
+                <p class="about-text">Currently managing and curating content for Khushaal Pawaar, a renowned content creator, driving millions of views and got him the Best Comedy Influencer Award. Former Show Producer at Red FM, where I developed award-winning radio shows. Also won the Best Podcast Award for creating engaging audio content. A content strategist and creator, specializing in fun, relatable, and impactful digital content.</p>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="25">0</span>
+                        <span class="stat-label">+ Brands</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="987">0</span>
+                        <span class="stat-label">K+ Followers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">+ Podcasts</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right">
+                <!-- IMAGE PLACEHOLDER: Another professional photo of Kunal, perhaps at work -->
+                <!-- Recommended size: 350x350px, rectangular crop showing work environment -->
+                <div class="about-image-placeholder" style="background-image: url(Sumit.jpg);">
+                    <!-- <i class="fas fa-camera"></i> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Timeline -->
+    <section id="work" class="work">
+        <div class="work-container">
+            <h2>Work Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Artist Manager & Content Strategist</h3>
+                        <span class="timeline-date">2023 - Currently</span>
+                        <p>As an Artist Manager and Content strategist i worked on Insta and Youtube Page. Achieved Various milestone and develop various IPs meanwhile successfully Cracking paid deals for Khushaal.</p>
+                        <span class="timeline-company">Khushaal Pawaar</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Show Producer</h3>
+                        <span class="timeline-date">2023</span>
+                        <p>Produce the evening show and ideate for various digital and on-air properties. Developed Various IPs in Pune.</p>
+                        <span class="timeline-company">Red FM Pune</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Podcast Producer</h3>
+                        <span class="timeline-date">2022</span>
+                        <p>Created and produced multiple podcasts while working with RJ Mantra.</p>
+                        <span class="timeline-company">Mantramugdh Production</span>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Show Intern</h3>
+                        <span class="timeline-date">2022</span>
+                        <p>Worked with RJ Malishka, Rishi Kapoor, and RJ Akriti on various projects.</p>
+                        <span class="timeline-company">Red FM, Mumbai</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Work Gallery -->
+    <section id="gallery" class="gallery">
+        <div class="gallery-container">
+            <h2>Khushaal Pawaar's Content Showcase</h2>
+            <div class="gallery-scroll">
+                <div class="gallery-track" id="gallery-track">
+                    <!-- IMAGE PLACEHOLDER: Screenshot of "Life is Beautiful" video/reel -->
+                    <!-- Recommended size: 300x200px, thumbnail from the 48M views content -->
+                    <div class="gallery-item">
+                        <div class="gallery-image-placeholder" style="background-image: url(Sumit.jpg);">
+                            <!-- <i class="fas fa-image"></i> -->
+                        </div>
+                        <div class="gallery-overlay">Life is Beautiful - 48M Views</div>
+                    </div>
+                    <!-- IMAGE PLACEHOLDER: Screenshot of "Chhoti Khushiyan" video/reel -->
+                    <!-- Recommended size: 300x200px, thumbnail from the 13.2M views content -->
+                    <div class="gallery-item">
+                        <div class="gallery-image-placeholder">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="gallery-overlay">Chhoti Khushiyan - 13.2M Views</div>
+                    </div>
+                    <!-- IMAGE PLACEHOLDER: Screenshot of "Secret Santa" video/reel -->
+                    <!-- Recommended size: 300x200px, thumbnail from the 12.5M views content -->
+                    <div class="gallery-item">
+                        <div class="gallery-image-placeholder">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="gallery-overlay">Secret Santa - 12.5M Views</div>
+                    </div>
+                    <!-- IMAGE PLACEHOLDER: Screenshot of "Mumbaikar" video/reel -->
+                    <!-- Recommended size: 300x200px, thumbnail from the 11.4M views content -->
+                    <div class="gallery-item">
+                        <div class="gallery-image-placeholder">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="gallery-overlay">Mumbaikar - 11.4M Views</div>
+                    </div>
+                    <!-- IMAGE PLACEHOLDER: Screenshot of "Kab Aaye Tum" video/reel -->
+                    <!-- Recommended size: 300x200px, thumbnail from the 10.5M views content -->
+                    <div class="gallery-item">
+                        <div class="gallery-image-placeholder">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="gallery-overlay">Kab Aaye Tum - 10.5M Views</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section id="instagram" class="instagram">
+        <div class="instagram-container">
+            <div class="instagram-left">
+                <h2>Managed Artist's Page</h2>
+                <div class="instagram-profile">
+                    <div class="instagram-info">
+                        <h3>@khushaal_pawaar</h3>
+                        <p>Comedy Content Creator</p>
+                        <div class="instagram-stats">
+                            <div class="stat">
+                                <strong>1,501</strong>
+                                <span>Posts</span>
+                            </div>
+                            <div class="stat">
+                                <strong>987K</strong>
+                                <span>Followers</span>
+                            </div>
+                            <div class="stat">
+                                <strong>2,095</strong>
+                                <span>Following</span>
+                            </div>
+                        </div>
+                        <div class="personal-page-info">
+                            <h4>Personal Page: @imkrunaal</h4>
+                            <p>Built a 13K+ strong Instagram community from scratch. Turned everyday moments into punchy, relatable reels that earned millions of organic views and likes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="instagram-right">
+                <div class="instagram-grid">
+                    <!-- IMAGE PLACEHOLDER: Khushaal's viral content thumbnails grid -->
+                    <!-- Each should be 150x150px, square format Instagram post thumbnails -->
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder" style="background-image: url(Sumit.jpg);">
+                            <!-- <i class="fab fa-instagram"></i> -->
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <!-- <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="instagram-post" onclick="window.open('https://instagram.com/khushaal_pawaar', '_blank')">
+                        <div class="instagram-image-placeholder">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaborations -->
+    <section id="collaborations" class="collaborations">
+        <div class="collaborations-container">
+            <h2>Key Collaborations</h2>
+            <div class="collaborations-grid">
+                <div class="collaboration-card">
+                    <!-- IMAGE PLACEHOLDER: Professional photo of RJ Malishka -->
+                    <!-- Recommended size: 100x100px, circular profile photo -->
+                    <div class="collaboration-image" style="background-image: url(Sumit.jpg);">
+                        <!-- <i class="fas fa-user-circle"></i> -->
+                    </div>
+                    <h3>RJ Malishka</h3>
+                    <p>Radio Jockey</p>
+                    <span class="company">Red FM Mumbai</span>
+                    <a href="#" class="social-link" target="_blank"><i class="fas fa-microphone"></i></a>
+                </div>
+                <div class="collaboration-card">
+                    <!-- IMAGE PLACEHOLDER: Professional photo of RJ Mantra -->
+                    <!-- Recommended size: 100x100px, circular profile photo -->
+                    <div class="collaboration-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>RJ Mantra</h3>
+                    <p>Radio Jockey & Producer</p>
+                    <span class="company">Mantramugdh Production</span>
+                    <a href="#" class="social-link" target="_blank"><i class="fas fa-podcast"></i></a>
+                </div>
+                <div class="collaboration-card">
+                    <!-- IMAGE PLACEHOLDER: Professional photo of Khushaal Pawaar -->
+                    <!-- Recommended size: 100x100px, circular profile photo -->
+                    <div class="collaboration-image">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>Khushaal Pawaar</h3>
+                    <p>Content Creator</p>
+                    <span class="company">Managed Artist</span>
+                    <a href="#" class="social-link" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section id="brands" class="brands">
+        <div class="brands-container">
+            <h2>Brands Worked With</h2>
+            <!-- IMAGE PLACEHOLDER: Brand logos should be added here as background images or logo files -->
+            <!-- Each brand item should have its respective logo, recommended size: 120x60px -->
+            <div class="brands-grid">
+                <div class="brand-item">Prime Video</div>
+                <div class="brand-item">Bajaj</div>
+                <div class="brand-item">Maybelline</div>
+                <div class="brand-item">QuillBot</div>
+                <div class="brand-item">Vivo</div>
+                <div class="brand-item">BookMyShow</div>
+                <div class="brand-item">Google</div>
+                <div class="brand-item">Center Fresh</div>
+                <div class="brand-item">Airtel</div>
+                <div class="brand-item">Cadbury</div>
+                <div class="brand-item">Oppo</div>
+                <div class="brand-item">Amazon</div>
+                <div class="brand-item">Dream11</div>
+                <div class="brand-item">Astrotalk</div>
+                <div class="brand-item">Flipkart</div>
+                <div class="brand-item">Zupee</div>
+                <div class="brand-item">YouTube</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Podcasts -->
+    <section id="podcasts" class="podcasts">
+        <div class="podcasts-container">
+            <h2>Award-Winning Podcasts</h2>
+            <div class="podcast-stats">
+                <span>15+ Podcasts Produced | Multiple Awards Won</span>
+            </div>
+            <div class="podcasts-grid">
+                <div class="podcast-card">
+                    <!-- IMAGE PLACEHOLDER: Mantra Mugdh podcast cover art -->
+                    <!-- Recommended size: 100x100px, square podcast cover -->
+                    <div class="podcast-cover" style="background-image: url(Sumit.jpg);">
+                        <!-- <i class="fas fa-podcast"></i> -->
+                    </div>
+                    <div class="podcast-info">
+                        <h3>Mantra Mugdh as Bhaskar Bose</h3>
+                        <p>Spotify Original - Best Fiction Podcast, Golden Mic Award</p>
+                        <div class="podcast-meta">
+                            <span>Spotify Original</span>
+                        </div>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i> Listen
+                        </button>
+                    </div>
+                </div>
+                <div class="podcast-card">
+                    <!-- IMAGE PLACEHOLDER: Point Pe Aao Na podcast cover art -->
+                    <!-- Recommended size: 100x100px, square podcast cover -->
+                    <div class="podcast-cover">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <div class="podcast-info">
+                        <h3>Point Pe Aao Na</h3>
+                        <p>Best Original Podcast, IWM Buzz Awards</p>
+                        <div class="podcast-meta">
+                            <span>Award Winner</span>
+                        </div>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i> Listen
+                        </button>
+                    </div>
+                </div>
+                <div class="podcast-card">
+                    <!-- IMAGE PLACEHOLDER: Rainbow Diaries podcast cover art -->
+                    <!-- Recommended size: 100x100px, square podcast cover -->
+                    <div class="podcast-cover">
+                        <i class="fas fa-rainbow"></i>
+                    </div>
+                    <div class="podcast-info">
+                        <h3>Rainbow Diaries</h3>
+                        <p>Best Educational Podcast, Golden Mic Award</p>
+                        <div class="podcast-meta">
+                            <span>Golden Mic Winner</span>
+                        </div>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i> Listen
+                        </button>
+                    </div>
+                </div>
+                <div class="podcast-card">
+                    <!-- IMAGE PLACEHOLDER: Sonu Sood podcast cover art -->
+                    <!-- Recommended size: 100x100px, square podcast cover -->
+                    <div class="podcast-cover">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="podcast-info">
+                        <h3>Sonu Sood as Commander Karan Saksena</h3>
+                        <p>Spotify Original based on novels by Amit Khan</p>
+                        <div class="podcast-meta">
+                            <span>Celebrity Collaboration</span>
+                        </div>
+                        <button class="play-button">
+                            <i class="fas fa-play"></i> Listen
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="waveform-background">
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+                <div class="wave"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-left">
+                <h2>Get In Touch</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="send-button">
+                        Send Message
+                    </button>
+                </form>
+                <div id="form-status" class="form-status"></div>
+            </div>
+            <div class="contact-right">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+91 8424869015</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>imkrunaalprajapati@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Mumbai, India</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Connect With Me</h3>
+                    <a href="https://instagram.com/imkrunaal" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>@imkrunaal</span>
+                    </a>
+                    <a href="#" target="_blank" class="social-icon linkedin">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <a href="mailto:imkrunaalprajapati@gmail.com" class="social-icon email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 Kunal Prajapati. All rights reserved. | Artist Manager & Content Strategist</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
