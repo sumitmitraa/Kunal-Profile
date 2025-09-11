@@ -4,13 +4,13 @@
 })();
 
 // Typing animation for hero tagline with Kunal's phrases
-const typingText = document.getElementById('typing-text');
-const phrases = [
-    "Artist Manager",
-    "Content Strategist",
-    "Podcast Producer", 
-    "Show Producer"
-];
+// const typingText = document.getElementById('typing-text');
+// const phrases = [
+//     "Artist Manager",
+//     "Content Strategist",
+//     "Podcast Producer", 
+//     "Show Producer"
+// ];
 
 let phraseIndex = 0;
 let charIndex = 0;
@@ -209,17 +209,17 @@ function initGalleryScroll() {
     }
 
     // Make gallery items clickable
-    document.querySelectorAll('.gallery-item').forEach((item, index) => {
-        item.addEventListener('click', function() {
-            const overlay = this.querySelector('.gallery-overlay');
-            if (overlay) {
-                alert(`Opening Khushaal's viral content: ${overlay.textContent}`);
-            }
-        });
+    // document.querySelectorAll('.gallery-item').forEach((item, index) => {
+    //     item.addEventListener('click', function() {
+    //         const overlay = this.querySelector('.gallery-overlay');
+    //         if (overlay) {
+    //             alert(`Opening Khushaal's viral content: ${overlay.textContent}`);
+    //         }
+    //     });
         
-        // Add cursor pointer
-        item.style.cursor = 'pointer';
-    });
+    //     // Add cursor pointer
+    //     item.style.cursor = 'pointer';
+    // });
 }
 
 // Initialize gallery scroll when DOM is loaded
@@ -298,8 +298,8 @@ document.addEventListener('DOMContentLoaded', function() {
     
     instagramPosts.forEach((post, index) => {
         post.addEventListener('click', function() {
-            // Open Khushaal's Instagram profile in new tab
-            window.open('https://instagram.com/khushaal_pawaar', '_blank');
+            // // Open Khushaal's Instagram profile in new tab
+            // window.open('https://instagram.com/khushaal_pawaar', '_blank');
         });
         
         // Add visual feedback
@@ -515,34 +515,34 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // Special functionality for Khushaal Pawaar's managed content showcase
-document.addEventListener('DOMContentLoaded', function() {
-    // Add click functionality to gallery items showing Khushaal's viral content
-    const galleryItems = document.querySelectorAll('.gallery-item');
-    galleryItems.forEach(item => {
-        item.addEventListener('click', function() {
-            const overlay = this.querySelector('.gallery-overlay');
-            if (overlay) {
-                const contentTitle = overlay.textContent;
-                let message = `🎬 Khushaal Pawaar's Viral Content\n\n${contentTitle}\n\n`;
+// document.addEventListener('DOMContentLoaded', function() {
+//     // Add click functionality to gallery items showing Khushaal's viral content
+//     const galleryItems = document.querySelectorAll('.gallery-item');
+//     galleryItems.forEach(item => {
+//         item.addEventListener('click', function() {
+//             const overlay = this.querySelector('.gallery-overlay');
+//             if (overlay) {
+//                 const contentTitle = overlay.textContent;
+//                 let message = `🎬 Khushaal Pawaar's Viral Content\n\n${contentTitle}\n\n`;
                 
-                if (contentTitle.includes('Life is Beautiful - 48M Views')) {
-                    message += 'The most viral content managed by Kunal, achieving 48 million views and massive audience engagement.';
-                } else if (contentTitle.includes('Chhoti Khushiyan - 13.2M Views')) {
-                    message += 'Heartwarming content series that resonated with millions, showcasing Kunal\'s content strategy expertise.';
-                } else if (contentTitle.includes('Secret Santa - 12.5M Views')) {
-                    message += 'Festive content that went viral, demonstrating perfect timing and audience understanding.';
-                } else if (contentTitle.includes('Mumbaikar - 11.4M Views')) {
-                    message += 'Local Mumbai-centric content that struck a chord with the regional audience.';
-                } else if (contentTitle.includes('Kab Aaye Tum - 10.5M Views')) {
-                    message += 'Relatable relationship content that achieved massive organic reach.';
-                }
+//                 if (contentTitle.includes('Life is Beautiful - 48M Views')) {
+//                     message += 'The most viral content managed by Kunal, achieving 48 million views and massive audience engagement.';
+//                 } else if (contentTitle.includes('Chhoti Khushiyan - 13.2M Views')) {
+//                     message += 'Heartwarming content series that resonated with millions, showcasing Kunal\'s content strategy expertise.';
+//                 } else if (contentTitle.includes('Secret Santa - 12.5M Views')) {
+//                     message += 'Festive content that went viral, demonstrating perfect timing and audience understanding.';
+//                 } else if (contentTitle.includes('Mumbaikar - 11.4M Views')) {
+//                     message += 'Local Mumbai-centric content that struck a chord with the regional audience.';
+//                 } else if (contentTitle.includes('Kab Aaye Tum - 10.5M Views')) {
+//                     message += 'Relatable relationship content that achieved massive organic reach.';
+//                 }
                 
-                message += '\n\nManaged and strategized by Kunal Prajapati - Award-winning Content Strategist.';
-                alert(message);
-            }
-        });
-    });
-});
+//                 message += '\n\nManaged and strategized by Kunal Prajapati - Award-winning Content Strategist.';
+//                 alert(message);
+//             }
+//         });
+//     });
+// });
 
 // Add special functionality for contact information display
 document.addEventListener('DOMContentLoaded', function() {
